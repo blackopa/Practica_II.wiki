@@ -19,7 +19,8 @@ Se utilizaron la Curva S y la Curva Plan vs Real para controlar el avance del pr
 ### BPMN con software
 ![BPMN_Revision_Informe_con_software](https://user-images.githubusercontent.com/16060907/215868772-56c60e36-7328-46e6-b849-7e6a3f0312c0.PNG)
 ### Casos de Uso
-![Casos de Uso](https://user-images.githubusercontent.com/16060907/215866872-f83a6f5b-1ed8-4c5d-820b-54d2e8de6985.PNG)
+![Casos de Uso](https://user-images.githubusercontent.com/16060907/215873789-952d4105-db29-4877-9dae-8687de9a759d.PNG)
+
 ### Requerimientos Funcionales, no Funcionales y Casos de Uso
 
 [Requerimeintos y Diseño.xlsx](https://github.com/blackopa/Practica_II/files/10550347/Requerimeintos.y.Diseno.xlsx)
